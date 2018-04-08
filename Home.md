@@ -6,8 +6,8 @@ Welcome to the Windows10-OpenSSH wiki!
 
 3. Optionally Install SSH daemon by executing the following command. 
 powershell.exe  -ExecutionPolicy Bypass -File "C:\Program Files\OpenSSH\install-sshd.ps1"
-**[SC] SetServiceObjectSecurity SUCCESS**
-**sshd and ssh-agent services successfully installed**
+__`_**[SC] SetServiceObjectSecurity SUCCESS**_`__
+__`_**sshd and ssh-agent services successfully installed**_`__
 
 4. Type ssh from the directory to see the usage for secure shell
 C:\Program Files\OpenSSH> ./ssh
@@ -19,7 +19,7 @@ usage: ssh [-46AaCfGgKkMNnqsTtVvXxYy] [-b bind_address] [-c cipher_spec]
            [-S ctl_path] [-W host:port] [-w local_tun[:remote_tun]]
            destination [command]
 
-5. Place the private key (the *.pem file) in the same folder where "SSH.exe" resides 
+5. Place the private key (the *.pem file) in the same folder where "**ssh.exe**" resides 
 
 6. Using windows file explorer, right-click on the file and ensure that only the logged in user has read-only permissions, effectively setting *nix equivalent file permission of '400'
 
@@ -31,7 +31,7 @@ in my case I'm trying to log on to the Amazon Linux Machine Image (AMI), and lo 
        _|  (     /   Amazon Linux AMI
       ___|\___|___|
 
-https://aws.amazon.com/amazon-linux-ami/2017.09-release-notes/
-8 package(s) needed for security, out of 13 available
-Run "sudo yum update" to apply all updates.
+`https://aws.amazon.com/amazon-linux-ami/2017.09-release-notes/`
+`8 package(s) needed for security, out of 13 available`
+`Run "sudo yum update" to apply all updates.`
 
